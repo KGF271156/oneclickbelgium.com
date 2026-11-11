@@ -1,0 +1,142 @@
+{
+  "slug": "east-flanders",
+  "name": "East Flanders",
+  "adjective": "East Flanders",
+  "people": "Belgians from East Flanders",
+  "eyebrow": "Province · Capital: Ghent",
+  "title": "East Flanders:",
+  "title_em": "Ghent, the Altarpiece and the Flemish Ardennes.",
+  "tagline": "Ghent's castle and canals, the Ghent Altarpiece, the Gentse Feesten and the climbs of the Tour of Flanders.",
+  "stats": [
+    [
+      "~1.6 M",
+      "inhabitants (approx.)"
+    ],
+    [
+      "Dutch",
+      "main language"
+    ]
+  ],
+  "summary": [
+    "East Flanders is a province of medieval towns and rolling countryside. Ghent, its capital, is a lively university city with canals, a castle of the counts and one of the great works of Flemish art.",
+    "Oudenaarde and the Flemish Ardennes are the heart of cycling's Tour of Flanders, while Geraardsbergen, Dendermonde and Aalst each have well-known festivals."
+  ],
+  "map": {
+    "viewBox": "142 41 201 202",
+    "lon0": 0,
+    "x0": -454.25,
+    "pxPerLon": 181.677,
+    "lat0": 0,
+    "y0": 14720.74,
+    "pxPerLat": 285.6242199348565,
+    "towns": [
+      {
+        "name": "Ghent",
+        "lat": 51.0543,
+        "lon": 3.7174,
+        "note": "The capital and the university city.",
+        "label": "left"
+      },
+      {
+        "name": "Aalst",
+        "lat": 50.9378,
+        "lon": 4.041,
+        "note": "The carnival town."
+      },
+      {
+        "name": "Oudenaarde",
+        "lat": 50.8467,
+        "lon": 3.6046,
+        "note": "Cycling and tapestries.",
+        "label": "left"
+      },
+      {
+        "name": "Dendermonde",
+        "lat": 51.0286,
+        "lon": 4.1006,
+        "note": "Home of the Ros Beiaard."
+      },
+      {
+        "name": "Sint-Niklaas",
+        "lat": 51.1651,
+        "lon": 4.1437,
+        "note": "A big market square."
+      },
+      {
+        "name": "Geraardsbergen",
+        "lat": 50.7733,
+        "lon": 3.8731,
+        "note": "The Muur climb and mattentaart."
+      }
+    ]
+  },
+  "famous_for": [
+    {
+      "title": "Ghent",
+      "text": "Medieval guild houses, the Gravensteen castle and the Ghent Altarpiece by the Van Eyck brothers."
+    },
+    {
+      "title": "Gentse Feesten",
+      "text": "Ten days of music and street theatre every July."
+    },
+    {
+      "title": "The Flemish Ardennes",
+      "text": "The cobbled climbs of the Tour of Flanders."
+    }
+  ],
+  "places": [
+    {
+      "name": "Gravensteen",
+      "where": "Ghent",
+      "text": "A 12th-century castle of the counts of Flanders."
+    },
+    {
+      "name": "St Bavo's Cathedral",
+      "where": "Ghent",
+      "text": "Home of the Ghent Altarpiece."
+    },
+    {
+      "name": "Tour of Flanders Centre",
+      "where": "Oudenaarde",
+      "text": "A museum and the finish of the race."
+    }
+  ],
+  "food": [
+    "Gentse waterzooi (creamy stew)",
+    "Cuberdons (Gentse neuzen) sweets",
+    "Mattentaart from Geraardsbergen",
+    "Tierenteyn mustard",
+    "Frites"
+  ],
+  "festivals": [
+    {
+      "name": "Gentse Feesten",
+      "where": "Ghent",
+      "month": 7,
+      "when": "Mid-July, ten days",
+      "text": "One of Europe's largest city festivals, with music, theatre and food.",
+      "diaspora": true
+    },
+    {
+      "name": "Aalst Carnival",
+      "where": "Aalst",
+      "month": 2,
+      "when": "February or March",
+      "text": "A famous carnival with huge parades."
+    }
+  ],
+  "sport": {
+    "intro": "KAA Gent are the biggest club, and cycling is a way of life from Oudenaarde to Geraardsbergen.",
+    "clubs": [
+      {
+        "name": "KAA Gent",
+        "sport": "Football",
+        "ground": "Planet Group Arena"
+      }
+    ]
+  },
+  "community": {
+    "intro": "Ghent and East Flanders people are known as the 'Ketjes' of Ghent, and the university city sends many graduates abroad."
+  },
+  "ancestry": "Tracing your family in Belgium? The State Archives of Belgium (Archéives de l'État / Rijksarchief) hold parish and civil registers, and many can be searched online at search.arch.be."
+}

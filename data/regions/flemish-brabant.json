@@ -1,0 +1,136 @@
+{
+  "slug": "flemish-brabant",
+  "name": "Flemish Brabant",
+  "adjective": "Flemish Brabant",
+  "people": "Belgians from Flemish Brabant",
+  "eyebrow": "Province · Capital: Leuven",
+  "title": "Flemish Brabant:",
+  "title_em": "Leuven, lambic and the home of Brussels Airport.",
+  "tagline": "The university town of Leuven, Tervuren, the lambic breweries of the Pajottenland and Rock Werchter.",
+  "stats": [
+    [
+      "~1.2 M",
+      "inhabitants (approx.)"
+    ],
+    [
+      "Dutch",
+      "main language"
+    ]
+  ],
+  "summary": [
+    "Flemish Brabant surrounds Brussels. Its capital Leuven has one of the oldest universities in Europe, founded in 1425, and a Gothic town hall that looks like a jewel box.",
+    "The province also holds Brussels Airport at Zaventem, the Africa Museum at Tervuren and the Pajottenland, whose farmhouse breweries make lambic and gueuze beer."
+  ],
+  "map": {
+    "viewBox": "237 125 267 134",
+    "lon0": 0,
+    "x0": -454.25,
+    "pxPerLon": 181.677,
+    "lat0": 0,
+    "y0": 14720.74,
+    "pxPerLat": 285.6242199348565,
+    "towns": [
+      {
+        "name": "Leuven",
+        "lat": 50.8798,
+        "lon": 4.7005,
+        "note": "The capital and university town.",
+        "label": "left"
+      },
+      {
+        "name": "Tervuren",
+        "lat": 50.8236,
+        "lon": 4.512,
+        "note": "The Africa Museum.",
+        "label": "left"
+      },
+      {
+        "name": "Zaventem",
+        "lat": 50.8845,
+        "lon": 4.47,
+        "note": "Brussels Airport."
+      },
+      {
+        "name": "Halle",
+        "lat": 50.7336,
+        "lon": 4.2381,
+        "note": "A basilica town.",
+        "label": "left"
+      },
+      {
+        "name": "Diest",
+        "lat": 50.9886,
+        "lon": 5.05,
+        "note": "A beer and history town."
+      },
+      {
+        "name": "Beersel",
+        "lat": 50.764,
+        "lon": 4.303,
+        "note": "A moated castle and lambic.",
+        "label": "left"
+      }
+    ]
+  },
+  "famous_for": [
+    {
+      "title": "Leuven",
+      "text": "A university town with a Gothic town hall and one of the world's biggest brewers."
+    },
+    {
+      "title": "The Pajottenland",
+      "text": "Rolling countryside and lambic breweries, famous for gueuze."
+    },
+    {
+      "title": "Rock Werchter",
+      "text": "One of Europe's biggest rock festivals."
+    }
+  ],
+  "places": [
+    {
+      "name": "Leuven Town Hall",
+      "where": "Leuven",
+      "text": "A Gothic masterpiece with 236 statues."
+    },
+    {
+      "name": "Africa Museum",
+      "where": "Tervuren",
+      "text": "A museum set in a royal park."
+    },
+    {
+      "name": "3 Fonteinen and Boon breweries",
+      "where": "Beersel and Lembeek",
+      "text": "Traditional lambic and gueuze producers."
+    }
+  ],
+  "food": [
+    "Gueuze and lambic",
+    "Stella Artois (born in Leuven)",
+    "Hageland wine",
+    "Frites",
+    "Tiense suiker (sugar) specialities"
+  ],
+  "festivals": [
+    {
+      "name": "Rock Werchter",
+      "where": "Werchter",
+      "month": 7,
+      "when": "Late June to early July",
+      "text": "A big rock festival in the countryside."
+    }
+  ],
+  "sport": {
+    "intro": "OH Leuven is the main football club and the province's cycling routes are well known.",
+    "clubs": [
+      {
+        "name": "OH Leuven",
+        "sport": "Football",
+        "ground": "Den Dreef"
+      }
+    ]
+  },
+  "community": {
+    "intro": "The Leuven university network reaches around the world, and many Belgians abroad are KU Leuven alumni."
+  },
+  "ancestry": "Tracing your family in Belgium? The State Archives of Belgium (Archéives de l'État / Rijksarchief) hold parish and civil registers, and many can be searched online at search.arch.be."
+}

@@ -1,0 +1,153 @@
+{
+  "slug": "liege",
+  "name": "Liège",
+  "adjective": "Liège",
+  "people": "Belgians from Liège",
+  "eyebrow": "Province · Capital: Liège",
+  "title": "Liège:",
+  "title_em": "the Meuse, Spa and the German-speaking east.",
+  "tagline": "The Meuse, La Batte market, Spa and Formula 1, the High Fens and the home of Jupiler.",
+  "stats": [
+    [
+      "~1.1 M",
+      "inhabitants (approx.)"
+    ],
+    [
+      "French (and German)",
+      "main language"
+    ]
+  ],
+  "summary": [
+    "Liège is the largest city in Wallonia, set on the River Meuse, a lively, bohemian city with a famous Sunday market. The province also includes the spa town of Spa, the Formula 1 circuit at Francorchamps and the High Fens.",
+    "In the east, around Eupen, is Belgium's German-speaking Community, giving Belgium its third language."
+  ],
+  "map": {
+    "viewBox": "436 193 289 224",
+    "lon0": 0,
+    "x0": -454.25,
+    "pxPerLon": 181.677,
+    "lat0": 0,
+    "y0": 14720.74,
+    "pxPerLat": 285.6242199348565,
+    "towns": [
+      {
+        "name": "Liège",
+        "lat": 50.6326,
+        "lon": 5.5797,
+        "note": "The 'Cité ardente' on the Meuse.",
+        "label": "left"
+      },
+      {
+        "name": "Spa",
+        "lat": 50.4921,
+        "lon": 5.8622,
+        "note": "The thermal town."
+      },
+      {
+        "name": "Eupen",
+        "lat": 50.628,
+        "lon": 6.0364,
+        "note": "The German-speaking capital."
+      },
+      {
+        "name": "Verviers",
+        "lat": 50.5885,
+        "lon": 5.8628,
+        "note": "The wool town."
+      },
+      {
+        "name": "Stavelot",
+        "lat": 50.3939,
+        "lon": 5.9317,
+        "note": "An abbey town and carnival."
+      },
+      {
+        "name": "Huy",
+        "lat": 50.519,
+        "lon": 5.24,
+        "note": "A fortress on the Meuse.",
+        "label": "left"
+      }
+    ]
+  },
+  "famous_for": [
+    {
+      "title": "Liège",
+      "text": "A Calatrava station, the Montagne de Bueren staircase and La Batte market."
+    },
+    {
+      "title": "Spa",
+      "text": "The thermal town that gave the world the word, and the Belgian Grand Prix."
+    },
+    {
+      "title": "The High Fens",
+      "text": "A high moor with Belgium's highest point at Signal de Botrange."
+    }
+  ],
+  "places": [
+    {
+      "name": "Liège-Guillemins Station",
+      "where": "Liège",
+      "text": "A white steel station by Santiago Calatrava."
+    },
+    {
+      "name": "Circuit de Spa-Francorchamps",
+      "where": "Stavelot",
+      "text": "A classic Formula 1 track in the Ardennes."
+    },
+    {
+      "name": "High Fens nature reserve",
+      "where": "Waimes",
+      "text": "A high plateau with boardwalks across the bog."
+    }
+  ],
+  "food": [
+    "Liège waffles and sirop de Liège",
+    "Boulets sauce lapin with frites",
+    "Herve cheese",
+    "Jupiler (brewed in Jupille)",
+    "Pékèt (jenever)"
+  ],
+  "festivals": [
+    {
+      "name": "Belgian Grand Prix",
+      "where": "Spa-Francorchamps",
+      "month": 7,
+      "when": "July",
+      "text": "Formula 1 on a legendary circuit."
+    },
+    {
+      "name": "15 August festival",
+      "where": "Liège (Outremeuse)",
+      "month": 8,
+      "when": "15 August",
+      "text": "The district of Outremeuse celebrates with a procession and fireworks."
+    },
+    {
+      "name": "Stavelot Laetare",
+      "where": "Stavelot",
+      "month": 3,
+      "when": "Mid-Lent weekend",
+      "text": "The carnival of the Blancs-Moussis in white robes and long noses."
+    }
+  ],
+  "sport": {
+    "intro": "Standard de Liège, with their passionate Sclessin crowd, are the best known club, and Liège hosts the end of the oldest classic race, Liège–Bastogne–Liège.",
+    "clubs": [
+      {
+        "name": "Standard de Liège",
+        "sport": "Football",
+        "ground": "Stade Maurice Dufrasne"
+      },
+      {
+        "name": "KAS Eupen",
+        "sport": "Football",
+        "ground": "Kehrwegstadion"
+      }
+    ]
+  },
+  "community": {
+    "intro": "Liège people are famed for their warmth and humour, and the province's three languages make its diaspora very multilingual."
+  },
+  "ancestry": "Tracing your family in Belgium? The State Archives of Belgium (Archéives de l'État / Rijksarchief) hold parish and civil registers, and many can be searched online at search.arch.be."
+}

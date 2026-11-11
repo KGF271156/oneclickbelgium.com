@@ -1,0 +1,140 @@
+{
+  "slug": "limburg",
+  "name": "Limburg",
+  "adjective": "Limburg",
+  "people": "Belgians from Limburg",
+  "eyebrow": "Province · Capital: Hasselt",
+  "title": "Limburg:",
+  "title_em": "orchards, genever and the Hoge Kempen.",
+  "tagline": "Hasselt, the Hoge Kempen National Park, fruit orchards and the Zolder racing circuit.",
+  "stats": [
+    [
+      "~0.9 M",
+      "inhabitants (approx.)"
+    ],
+    [
+      "Dutch",
+      "main language"
+    ]
+  ],
+  "summary": [
+    "Limburg is the green eastern province of Flanders, bordering the Netherlands. Its capital Hasselt is known for its jenever gin and fashion museum, and the province is dotted with orchards, heathland and pine forest.",
+    "It holds Flanders' only national park, Hoge Kempen, and Haspengouw, the fruit-growing region that blossoms in spring. Tongeren claims to be Belgium's oldest town."
+  ],
+  "map": {
+    "viewBox": "443 59 184 194",
+    "lon0": 0,
+    "x0": -454.25,
+    "pxPerLon": 181.677,
+    "lat0": 0,
+    "y0": 14720.74,
+    "pxPerLat": 285.6242199348565,
+    "towns": [
+      {
+        "name": "Hasselt",
+        "lat": 50.9307,
+        "lon": 5.3325,
+        "note": "The capital and the home of jenever.",
+        "label": "left"
+      },
+      {
+        "name": "Genk",
+        "lat": 50.965,
+        "lon": 5.5,
+        "note": "A former mining town."
+      },
+      {
+        "name": "Tongeren",
+        "lat": 50.7804,
+        "lon": 5.465,
+        "note": "Belgium's oldest town."
+      },
+      {
+        "name": "Sint-Truiden",
+        "lat": 50.8167,
+        "lon": 5.1862,
+        "note": "The fruit capital.",
+        "label": "left"
+      },
+      {
+        "name": "Zolder",
+        "lat": 50.9906,
+        "lon": 5.2564,
+        "note": "The racing circuit.",
+        "label": "left"
+      },
+      {
+        "name": "Maaseik",
+        "lat": 51.097,
+        "lon": 5.789,
+        "note": "A Meuse town on the Dutch border."
+      }
+    ]
+  },
+  "famous_for": [
+    {
+      "title": "Hasselt and jenever",
+      "text": "A genever museum, a Japanese garden and a lively shopping centre."
+    },
+    {
+      "title": "Hoge Kempen National Park",
+      "text": "Flanders' only national park, with heath and pine woods."
+    },
+    {
+      "title": "Haspengouw",
+      "text": "Apple, pear and cherry orchards that blossom in April."
+    }
+  ],
+  "places": [
+    {
+      "name": "Bokrijk Open-Air Museum",
+      "where": "Genk",
+      "text": "A park of historic buildings and nature."
+    },
+    {
+      "name": "Hoge Kempen National Park",
+      "where": "Genk",
+      "text": "Forest, heath and marsh for hikers."
+    },
+    {
+      "name": "Tongeren Gallo-Roman Museum",
+      "where": "Tongeren",
+      "text": "The story of Belgium's Roman north."
+    }
+  ],
+  "food": [
+    "Speculoos and Limburg vlaai (fruit tart)",
+    "Jenever",
+    "Haspengouw fruit",
+    "Frites",
+    "Local ales"
+  ],
+  "festivals": [
+    {
+      "name": "Pukkelpop",
+      "where": "Hasselt",
+      "month": 8,
+      "when": "Mid-August",
+      "text": "A major music festival at Kiewit."
+    }
+  ],
+  "sport": {
+    "intro": "KRC Genk and Sint-Truidense VV lead football, and the Zolder circuit is a motor-racing home.",
+    "clubs": [
+      {
+        "name": "KRC Genk",
+        "sport": "Football",
+        "ground": "Cegeka Arena"
+      },
+      {
+        "name": "Sint-Truidense VV",
+        "sport": "Football",
+        "ground": "Stayen"
+      }
+    ]
+  },
+  "community": {
+    "intro": "Limburg has a strong mining and industrial history, and Limburgers abroad often stay close to their local dialect and food."
+  },
+  "ancestry": "Tracing your family in Belgium? The State Archives of Belgium (Archéives de l'État / Rijksarchief) hold parish and civil registers, and many can be searched online at search.arch.be."
+}

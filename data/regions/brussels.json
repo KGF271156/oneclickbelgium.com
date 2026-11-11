@@ -1,0 +1,152 @@
+{
+  "slug": "brussels",
+  "name": "Brussels-Capital Region",
+  "adjective": "Brussels-Capital Region",
+  "people": "Belgians from Brussels-Capital Region",
+  "eyebrow": "Capital Region · Brussels",
+  "title": "Brussels-Capital Region:",
+  "title_em": "the capital of Belgium and of Europe.",
+  "tagline": "The Grand-Place, the Atomium, Art Nouveau, comic strips and the home of the European institutions.",
+  "stats": [
+    [
+      "~1.2 M",
+      "inhabitants (approx.)"
+    ],
+    [
+      "French and Dutch",
+      "main language"
+    ]
+  ],
+  "summary": [
+    "Brussels is the capital of Belgium and the main seat of the European Union's institutions, as well as the headquarters of NATO. It is a bilingual French and Dutch city, and one of the most international in Europe.",
+    "Its Grand-Place is a UNESCO World Heritage Site, and the city is known for Art Nouveau architecture by Victor Horta, the Atomium, comic-strip murals and some of the best frites, waffles and chocolate shops in the country."
+  ],
+  "map": {
+    "viewBox": "314 177 46 46",
+    "lon0": 0,
+    "x0": -454.25,
+    "pxPerLon": 181.677,
+    "lat0": 0,
+    "y0": 14720.74,
+    "pxPerLat": 285.6242199348565,
+    "towns": [
+      {
+        "name": "Grand-Place",
+        "lat": 50.8467,
+        "lon": 4.3525,
+        "note": "The heart of the city."
+      },
+      {
+        "name": "Atomium",
+        "lat": 50.8949,
+        "lon": 4.3415,
+        "note": "The giant atom."
+      },
+      {
+        "name": "Ixelles",
+        "lat": 50.8333,
+        "lon": 4.3667,
+        "note": "Art Nouveau houses and Flagey."
+      },
+      {
+        "name": "Anderlecht",
+        "lat": 50.8333,
+        "lon": 4.3167,
+        "note": "RSC Anderlecht and the Erasmus house.",
+        "label": "left"
+      },
+      {
+        "name": "Schaerbeek",
+        "lat": 50.8667,
+        "lon": 4.3833,
+        "note": "A diverse district with Art Nouveau gems."
+      }
+    ]
+  },
+  "famous_for": [
+    {
+      "title": "The Grand-Place",
+      "text": "A guild-hall square that Victor Hugo called the richest theatre in the world; a UNESCO World Heritage Site."
+    },
+    {
+      "title": "Art Nouveau and comics",
+      "text": "Horta's townhouses and the comic-strip route celebrating Tintin, the Smurfs and Lucky Luke."
+    },
+    {
+      "title": "The European capital",
+      "text": "The European Commission, Council and Parliament sit here, with NATO close by."
+    }
+  ],
+  "places": [
+    {
+      "name": "Grand-Place",
+      "where": "Brussels",
+      "text": "The central square with its guild houses and Town Hall."
+    },
+    {
+      "name": "Atomium",
+      "where": "Heysel",
+      "text": "A giant iron-atom landmark built for the 1958 World Fair."
+    },
+    {
+      "name": "Magritte Museum and the Royal Museums of Fine Arts",
+      "where": "Mont des Arts",
+      "text": "The world's largest Magritte collection."
+    }
+  ],
+  "food": [
+    "Frites with mayonnaise",
+    "Belgian waffles",
+    "Pralines and chocolate",
+    "Mussels (moules-frites)",
+    "Gueuze and lambic beer"
+  ],
+  "festivals": [
+    {
+      "name": "Ommegang",
+      "where": "Grand-Place",
+      "month": 7,
+      "when": "Early July",
+      "text": "A historic costume procession on the Grand-Place that recalls the 16th century.",
+      "diaspora": true
+    },
+    {
+      "name": "Flower Carpet",
+      "where": "Grand-Place",
+      "month": 8,
+      "when": "August, in even-numbered years",
+      "text": "Hundreds of thousands of begonias laid out as a carpet on the Grand-Place."
+    },
+    {
+      "name": "Plaisirs d'Hiver (Winter Wonders)",
+      "where": "City centre",
+      "month": 12,
+      "when": "Late November to early January",
+      "text": "Christmas market, ice rink and lights across the old town."
+    }
+  ],
+  "sport": {
+    "intro": "RSC Anderlecht and Royale Union Saint-Gilloise are the best-known clubs, and the King Baudouin Stadium hosts the Red Devils and the Memorial Van Damme athletics meeting.",
+    "clubs": [
+      {
+        "name": "RSC Anderlecht",
+        "sport": "Football",
+        "ground": "Lotto Park"
+      },
+      {
+        "name": "Royale Union Saint-Gilloise",
+        "sport": "Football",
+        "ground": "Stade Joseph Marien"
+      },
+      {
+        "name": "Red Devils",
+        "sport": "Football",
+        "ground": "King Baudouin Stadium"
+      }
+    ]
+  },
+  "community": {
+    "intro": "Brussels people are among the most travelled Belgians, and the Brussels diaspora includes many who work in international institutions across Europe."
+  },
+  "ancestry": "Tracing your family in Belgium? The State Archives of Belgium (Archéives de l'État / Rijksarchief) hold parish and civil registers, and many can be searched online at search.arch.be."
+}

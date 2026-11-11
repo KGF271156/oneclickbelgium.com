@@ -1,0 +1,149 @@
+{
+  "slug": "luxembourg",
+  "name": "Luxembourg Province",
+  "adjective": "Luxembourg Province",
+  "people": "Belgians from Luxembourg Province",
+  "eyebrow": "Province · Capital: Arlon",
+  "title": "Luxembourg Province:",
+  "title_em": "the Ardennes, Bastogne and the forests.",
+  "tagline": "Wild Ardennes forests, Bastogne, Bouillon Castle, Durbuy, Orval and good game.",
+  "stats": [
+    [
+      "~0.3 M",
+      "inhabitants (approx.)"
+    ],
+    [
+      "French",
+      "main language"
+    ]
+  ],
+  "summary": [
+    "The Belgian province of Luxembourg is the most forested and sparsely populated part of Belgium: the heart of the Ardennes. It borders the Grand Duchy of Luxembourg and is named after it.",
+    "It was a battleground in the winter of 1944–45, and Bastogne is a place of remembrance for Americans, British and Canadians. Today the province is known for outdoor life, rivers and hearty food."
+  ],
+  "map": {
+    "viewBox": "433 301 225 298",
+    "lon0": 0,
+    "x0": -454.25,
+    "pxPerLon": 181.677,
+    "lat0": 0,
+    "y0": 14720.74,
+    "pxPerLat": 285.6242199348565,
+    "towns": [
+      {
+        "name": "Arlon",
+        "lat": 49.6833,
+        "lon": 5.8167,
+        "note": "The capital."
+      },
+      {
+        "name": "Bastogne",
+        "lat": 50.0,
+        "lon": 5.7167,
+        "note": "The war memorial town."
+      },
+      {
+        "name": "Bouillon",
+        "lat": 49.7917,
+        "lon": 5.0667,
+        "note": "A castle by the Semois.",
+        "label": "left"
+      },
+      {
+        "name": "La Roche-en-Ardenne",
+        "lat": 50.1833,
+        "lon": 5.5833,
+        "note": "A castle town on the Ourthe."
+      },
+      {
+        "name": "Durbuy",
+        "lat": 50.35,
+        "lon": 5.4583,
+        "note": "The tiny city."
+      },
+      {
+        "name": "Orval",
+        "lat": 49.6384,
+        "lon": 5.3495,
+        "note": "The Trappist abbey.",
+        "label": "left"
+      },
+      {
+        "name": "Marche-en-Famenne",
+        "lat": 50.227,
+        "lon": 5.344,
+        "note": "A market town.",
+        "label": "left"
+      }
+    ]
+  },
+  "famous_for": [
+    {
+      "title": "Bastogne",
+      "text": "The Battle of the Bulge and the 'Nuts!' reply."
+    },
+    {
+      "title": "The Ardennes",
+      "text": "Forests, rivers and castles such as Bouillon."
+    },
+    {
+      "title": "Durbuy",
+      "text": "A tiny medieval town that calls itself the smallest city in the world."
+    }
+  ],
+  "places": [
+    {
+      "name": "Bastogne War Museum",
+      "where": "Bastogne",
+      "text": "A museum on the winter 1944 battle, with the Mardasson memorial."
+    },
+    {
+      "name": "Bouillon Castle",
+      "where": "Bouillon",
+      "text": "A medieval fortress above the Semois."
+    },
+    {
+      "name": "Orval Abbey",
+      "where": "Villers-devant-Orval",
+      "text": "A Trappist abbey making beer and cheese."
+    }
+  ],
+  "food": [
+    "Ardennes ham",
+    "Wild boar and venison",
+    "Orval beer and cheese",
+    "Frites",
+    "Tarte au riz"
+  ],
+  "festivals": [
+    {
+      "name": "Battle of the Bulge commemorations",
+      "where": "Bastogne",
+      "month": 12,
+      "when": "December",
+      "text": "Ceremonies recall the winter of 1944 and the Americans who held the town.",
+      "diaspora": true
+    },
+    {
+      "name": "Liège–Bastogne–Liège",
+      "where": "Bastogne",
+      "month": 4,
+      "when": "April",
+      "text": "The oldest of cycling's Monuments turns at Bastogne."
+    }
+  ],
+  "sport": {
+    "intro": "RE Virton is the local football club, and the Ardennes classic cycling race is the big sporting date.",
+    "clubs": [
+      {
+        "name": "RE Virton",
+        "sport": "Football",
+        "ground": "Stade Yvan Georges"
+      }
+    ]
+  },
+  "community": {
+    "intro": "Families from the Ardennes have close ties to the US, because of the liberation in 1944."
+  },
+  "ancestry": "Tracing your family in Belgium? The State Archives of Belgium (Archéives de l'État / Rijksarchief) hold parish and civil registers, and many can be searched online at search.arch.be."
+}

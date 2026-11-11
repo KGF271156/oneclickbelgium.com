@@ -1,0 +1,136 @@
+{
+  "slug": "walloon-brabant",
+  "name": "Walloon Brabant",
+  "adjective": "Walloon Brabant",
+  "people": "Belgians from Walloon Brabant",
+  "eyebrow": "Province · Capital: Wavre",
+  "title": "Walloon Brabant:",
+  "title_em": "Waterloo, Louvain-la-Neuve and green Wallonia.",
+  "tagline": "The battlefield of Waterloo, the planned university town of Louvain-la-Neuve and Villers Abbey.",
+  "stats": [
+    [
+      "~0.4 M",
+      "inhabitants (approx.)"
+    ],
+    [
+      "French",
+      "main language"
+    ]
+  ],
+  "summary": [
+    "Walloon Brabant is the French-speaking province south of Brussels. Its name is on the world map for Waterloo, where Napoleon was defeated in 1815, and the Lion's Mound still marks the battlefield.",
+    "It is also a university province: Louvain-la-Neuve was built from scratch in the 1970s for UCLouvain, and the ruined Villers Abbey is a quiet, romantic spot."
+  ],
+  "map": {
+    "viewBox": "278 200 191 100",
+    "lon0": 0,
+    "x0": -454.25,
+    "pxPerLon": 181.677,
+    "lat0": 0,
+    "y0": 14720.74,
+    "pxPerLat": 285.6242199348565,
+    "towns": [
+      {
+        "name": "Wavre",
+        "lat": 50.717,
+        "lon": 4.612,
+        "note": "The capital.",
+        "label": "left"
+      },
+      {
+        "name": "Waterloo",
+        "lat": 50.7155,
+        "lon": 4.3991,
+        "note": "The battlefield.",
+        "label": "left"
+      },
+      {
+        "name": "Nivelles",
+        "lat": 50.598,
+        "lon": 4.328,
+        "note": "A collegiate church town.",
+        "label": "left"
+      },
+      {
+        "name": "Louvain-la-Neuve",
+        "lat": 50.6683,
+        "lon": 4.6117,
+        "note": "The university town."
+      },
+      {
+        "name": "Villers-la-Ville",
+        "lat": 50.5833,
+        "lon": 4.5333,
+        "note": "The abbey ruins."
+      },
+      {
+        "name": "Jodoigne",
+        "lat": 50.723,
+        "lon": 4.872,
+        "note": "A market town."
+      }
+    ]
+  },
+  "famous_for": [
+    {
+      "title": "Waterloo",
+      "text": "The 1815 battlefield, the Lion's Mound and the panorama."
+    },
+    {
+      "title": "Louvain-la-Neuve",
+      "text": "A car-free university town built in the 1970s."
+    },
+    {
+      "title": "Villers Abbey",
+      "text": "A ruined Cistercian abbey in a green valley."
+    }
+  ],
+  "places": [
+    {
+      "name": "Lion's Mound",
+      "where": "Waterloo",
+      "text": "A 40-metre mound with a view over the battlefield."
+    },
+    {
+      "name": "Villers Abbey",
+      "where": "Villers-la-Ville",
+      "text": "A ruined medieval abbey."
+    },
+    {
+      "name": "Walibi Belgium",
+      "where": "Wavre",
+      "text": "A big theme park."
+    }
+  ],
+  "food": [
+    "Tarte al d'jote (Nivelles)",
+    "Frites",
+    "Waterloo beer",
+    "Local cheeses",
+    "Wallonian ham"
+  ],
+  "festivals": [
+    {
+      "name": "Waterloo anniversary",
+      "where": "Waterloo",
+      "month": 6,
+      "when": "18 June",
+      "text": "Commemorations and re-enactments of the 1815 battle.",
+      "diaspora": true
+    }
+  ],
+  "sport": {
+    "intro": "Walloon Brabant is a hockey stronghold: Waterloo Ducks are one of Europe's best clubs.",
+    "clubs": [
+      {
+        "name": "Waterloo Ducks",
+        "sport": "Hockey",
+        "ground": "Waterloo"
+      }
+    ]
+  },
+  "community": {
+    "intro": "UCLouvain graduates and Waterloo history draw many foreign visitors, and Walloon Brabant people are well-travelled."
+  },
+  "ancestry": "Tracing your family in Belgium? The State Archives of Belgium (Archéives de l'État / Rijksarchief) hold parish and civil registers, and many can be searched online at search.arch.be."
+}

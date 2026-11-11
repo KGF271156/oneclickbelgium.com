@@ -1,0 +1,175 @@
+{
+  "slug": "west-flanders",
+  "name": "West Flanders",
+  "adjective": "West Flanders",
+  "people": "Belgians from West Flanders",
+  "eyebrow": "Province · Capital: Bruges",
+  "title": "West Flanders:",
+  "title_em": "Bruges, the coast and the battlefields.",
+  "tagline": "Medieval Bruges, the North Sea coast and tram, the Last Post at Ypres and the abbey beers of Westvleteren.",
+  "stats": [
+    [
+      "~1.2 M",
+      "inhabitants (approx.)"
+    ],
+    [
+      "Dutch",
+      "main language"
+    ]
+  ],
+  "summary": [
+    "West Flanders is Belgium's coastal province, with 67 kilometres of North Sea beaches, linked by the world's longest tram line. Bruges, its capital, has one of the best-preserved medieval centres in Europe.",
+    "Inland is the Westhoek, where the First World War was fought around Ypres. Visitors and families from Britain, Canada, Australia and New Zealand come to remember at the Menin Gate and Tyne Cot Cemetery."
+  ],
+  "map": {
+    "viewBox": "-1 38 200 213",
+    "lon0": 0,
+    "x0": -454.25,
+    "pxPerLon": 181.677,
+    "lat0": 0,
+    "y0": 14720.74,
+    "pxPerLat": 285.6242199348565,
+    "towns": [
+      {
+        "name": "Bruges",
+        "lat": 51.2093,
+        "lon": 3.2247,
+        "note": "The capital and medieval city.",
+        "label": "left"
+      },
+      {
+        "name": "Ypres",
+        "lat": 50.8503,
+        "lon": 2.885,
+        "note": "The Menin Gate.",
+        "label": "left"
+      },
+      {
+        "name": "Ostend",
+        "lat": 51.2254,
+        "lon": 2.912,
+        "note": "The seaside capital.",
+        "label": "left"
+      },
+      {
+        "name": "Knokke-Heist",
+        "lat": 51.3478,
+        "lon": 3.2928,
+        "note": "A smart coastal resort."
+      },
+      {
+        "name": "De Panne",
+        "lat": 51.0988,
+        "lon": 2.6003,
+        "note": "A beach town by the French border.",
+        "label": "left"
+      },
+      {
+        "name": "Kortrijk",
+        "lat": 50.828,
+        "lon": 3.265,
+        "note": "A river Lys town.",
+        "label": "left"
+      },
+      {
+        "name": "Poperinge",
+        "lat": 50.8545,
+        "lon": 2.726,
+        "note": "The hop capital.",
+        "label": "left"
+      },
+      {
+        "name": "Roeselare",
+        "lat": 50.9453,
+        "lon": 3.1244,
+        "note": "Home of Rodenbach."
+      }
+    ]
+  },
+  "famous_for": [
+    {
+      "title": "Bruges",
+      "text": "Canals, a Belfry and a historic centre that is a UNESCO World Heritage Site."
+    },
+    {
+      "title": "The Coast",
+      "text": "From Knokke to De Panne along a tram line, with brown shrimp croquettes at the end."
+    },
+    {
+      "title": "Ypres and the Last Post",
+      "text": "The Menin Gate ceremony, held every evening since 1928."
+    }
+  ],
+  "places": [
+    {
+      "name": "Belfry and Markt",
+      "where": "Bruges",
+      "text": "A 83-metre medieval tower above the market square."
+    },
+    {
+      "name": "Menin Gate",
+      "where": "Ypres",
+      "text": "A memorial to the missing, with a daily Last Post ceremony."
+    },
+    {
+      "name": "Tyne Cot Cemetery",
+      "where": "Passendale",
+      "text": "The largest Commonwealth war cemetery in the world."
+    }
+  ],
+  "food": [
+    "Shrimp croquettes",
+    "Moules-frites",
+    "Hop shoots from Poperinge",
+    "Westvleteren abbey beer",
+    "Brugse Zot and Rodenbach"
+  ],
+  "festivals": [
+    {
+      "name": "Last Post ceremony",
+      "where": "Ypres",
+      "month": 1,
+      "when": "Every evening at 8 pm",
+      "text": "Buglers play the Last Post at the Menin Gate, a tradition since 1928.",
+      "diaspora": true
+    },
+    {
+      "name": "Procession of the Holy Blood",
+      "where": "Bruges",
+      "month": 5,
+      "when": "Ascension Day",
+      "text": "A medieval procession through the city."
+    },
+    {
+      "name": "Hoppefeesten",
+      "where": "Poperinge",
+      "month": 9,
+      "when": "September, every three years",
+      "text": "A hop festival with a parade of the hop growers."
+    }
+  ],
+  "sport": {
+    "intro": "Club Brugge and Cercle Brugge both play in the Jan Breydel stadium, and the coast is a cycling and sailing playground.",
+    "clubs": [
+      {
+        "name": "Club Brugge",
+        "sport": "Football",
+        "ground": "Jan Breydel Stadium"
+      },
+      {
+        "name": "Cercle Brugge",
+        "sport": "Football",
+        "ground": "Jan Breydel Stadium"
+      },
+      {
+        "name": "KV Oostende",
+        "sport": "Football",
+        "ground": "Diaz Arena"
+      }
+    ]
+  },
+  "community": {
+    "intro": "West Flanders families in Britain, Canada and the US keep close ties with the Westhoek, and the war commemorations are a meeting point."
+  },
+  "ancestry": "Tracing your family in Belgium? The State Archives of Belgium (Archéives de l'État / Rijksarchief) hold parish and civil registers, and many can be searched online at search.arch.be."
+}

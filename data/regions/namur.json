@@ -1,0 +1,136 @@
+{
+  "slug": "namur",
+  "name": "Namur",
+  "adjective": "Namur",
+  "people": "Belgians from Namur",
+  "eyebrow": "Province · Capital: Namur",
+  "title": "Namur:",
+  "title_em": "the Citadel, the Meuse and Dinant.",
+  "tagline": "The capital of Wallonia, a great citadel, Dinant on the Meuse, Leffe and Rochefort.",
+  "stats": [
+    [
+      "~0.5 M",
+      "inhabitants (approx.)"
+    ],
+    [
+      "French",
+      "main language"
+    ]
+  ],
+  "summary": [
+    "Namur is the capital of Wallonia, where the Sambre meets the Meuse, below a huge citadel. The province is a land of rocky river valleys, castles and caves.",
+    "Dinant, the birthplace of the saxophone inventor Adolphe Sax, is home to Leffe beer. Rochefort has a Trappist abbey, and the Han-sur-Lesse caves are among Europe's finest."
+  ],
+  "map": {
+    "viewBox": "313 241 234 275",
+    "lon0": 0,
+    "x0": -454.25,
+    "pxPerLon": 181.677,
+    "lat0": 0,
+    "y0": 14720.74,
+    "pxPerLat": 285.6242199348565,
+    "towns": [
+      {
+        "name": "Namur",
+        "lat": 50.4674,
+        "lon": 4.872,
+        "note": "The capital of Wallonia.",
+        "label": "left"
+      },
+      {
+        "name": "Dinant",
+        "lat": 50.2603,
+        "lon": 4.912,
+        "note": "Leffe and the saxophone."
+      },
+      {
+        "name": "Rochefort",
+        "lat": 50.159,
+        "lon": 5.222,
+        "note": "A Trappist abbey."
+      },
+      {
+        "name": "Wépion",
+        "lat": 50.4147,
+        "lon": 4.8588,
+        "note": "Strawberry country.",
+        "label": "left"
+      },
+      {
+        "name": "Han-sur-Lesse",
+        "lat": 50.125,
+        "lon": 5.187,
+        "note": "The caves."
+      },
+      {
+        "name": "Ciney",
+        "lat": 50.294,
+        "lon": 5.097,
+        "note": "A market town."
+      }
+    ]
+  },
+  "famous_for": [
+    {
+      "title": "The Namur Citadel",
+      "text": "A huge fortress over the confluence of two rivers."
+    },
+    {
+      "title": "Dinant",
+      "text": "A colourful Meuse town with a collegiate church and a cable car to the citadel."
+    },
+    {
+      "title": "Han-sur-Lesse",
+      "text": "Underground caves and a wildlife park."
+    }
+  ],
+  "places": [
+    {
+      "name": "Namur Citadel",
+      "where": "Namur",
+      "text": "A fortress that dominates the city."
+    },
+    {
+      "name": "Dinant Citadel",
+      "where": "Dinant",
+      "text": "A hilltop citadel above the Meuse."
+    },
+    {
+      "name": "Grottes de Han",
+      "where": "Han-sur-Lesse",
+      "text": "Caves reached by tram, with spectacular chambers."
+    }
+  ],
+  "food": [
+    "Leffe beer",
+    "Couque de Dinant (hard biscuit)",
+    "Wépion strawberries",
+    "Rochefort beer",
+    "Frites"
+  ],
+  "festivals": [
+    {
+      "name": "Fêtes de Wallonie",
+      "where": "Namur",
+      "month": 9,
+      "when": "Third weekend of September",
+      "text": "Wallonia's celebration, with concerts and the stilt-walkers of Namur.",
+      "diaspora": true
+    },
+    {
+      "name": "Namur Francophone Film Festival (FIFF)",
+      "where": "Namur",
+      "month": 10,
+      "when": "October",
+      "text": "A major festival of French-language cinema."
+    }
+  ],
+  "sport": {
+    "intro": "Namur has strong basketball and hockey, and the Mur de Huy climb is a landmark of the Flèche Wallonne.",
+    "clubs": []
+  },
+  "community": {
+    "intro": "People from Namur and Dinant abroad often return for the Fêtes de Wallonie in September."
+  },
+  "ancestry": "Tracing your family in Belgium? The State Archives of Belgium (Archéives de l'État / Rijksarchief) hold parish and civil registers, and many can be searched online at search.arch.be."
+}

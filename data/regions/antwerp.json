@@ -1,0 +1,146 @@
+{
+  "slug": "antwerp",
+  "name": "Antwerp",
+  "adjective": "Antwerp",
+  "people": "Belgians from Antwerp",
+  "eyebrow": "Province · Capital: Antwerp",
+  "title": "Antwerp:",
+  "title_em": "the port, the diamonds and Rubens.",
+  "tagline": "One of Europe's great ports, the diamond district, Rubens, fashion and Tomorrowland.",
+  "stats": [
+    [
+      "~1.9 M",
+      "inhabitants (approx.)"
+    ],
+    [
+      "Dutch",
+      "main language"
+    ]
+  ],
+  "summary": [
+    "Antwerp is Flanders' largest province, with a major port on the Scheldt and a historic city centre of guild houses, churches and cafés. It was the home of the painter Peter Paul Rubens.",
+    "The city is known worldwide for its diamond trade and for fashion designers who trained at the Royal Academy. Mechelen, the old capital of the Low Countries, and the Kempen heathland lie in the same province."
+  ],
+  "map": {
+    "viewBox": "292 -2 224 169",
+    "lon0": 0,
+    "x0": -454.25,
+    "pxPerLon": 181.677,
+    "lat0": 0,
+    "y0": 14720.74,
+    "pxPerLat": 285.6242199348565,
+    "towns": [
+      {
+        "name": "Antwerp",
+        "lat": 51.2194,
+        "lon": 4.4025,
+        "note": "The port city on the Scheldt.",
+        "label": "left"
+      },
+      {
+        "name": "Mechelen",
+        "lat": 51.0259,
+        "lon": 4.4776,
+        "note": "The old capital of the Low Countries.",
+        "label": "left"
+      },
+      {
+        "name": "Turnhout",
+        "lat": 51.3227,
+        "lon": 4.9447,
+        "note": "The playing-card town."
+      },
+      {
+        "name": "Boom",
+        "lat": 51.0905,
+        "lon": 4.3672,
+        "note": "Home of Tomorrowland.",
+        "label": "left"
+      },
+      {
+        "name": "Lier",
+        "lat": 51.1313,
+        "lon": 4.5703,
+        "note": "A beguinage town."
+      },
+      {
+        "name": "Geel",
+        "lat": 51.1626,
+        "lon": 4.9889,
+        "note": "A town with a famous family-care tradition."
+      }
+    ]
+  },
+  "famous_for": [
+    {
+      "title": "The Port of Antwerp",
+      "text": "One of the busiest ports in Europe, handling goods for the whole continent."
+    },
+    {
+      "title": "The diamond district",
+      "text": "A centre of the world's diamond trade near the Central Station."
+    },
+    {
+      "title": "Rubens and Antwerp Fashion",
+      "text": "Baroque masterpieces and the cutting-edge Antwerp Six school of fashion."
+    }
+  ],
+  "places": [
+    {
+      "name": "Cathedral of Our Lady",
+      "where": "Antwerp",
+      "text": "A Gothic cathedral with works by Rubens."
+    },
+    {
+      "name": "Antwerp Central Station",
+      "where": "Antwerp",
+      "text": "A railway cathedral often ranked among the most beautiful stations in the world."
+    },
+    {
+      "name": "Rubens House",
+      "where": "Antwerp",
+      "text": "The artist's home and studio."
+    }
+  ],
+  "food": [
+    "Frites and stoofvlees (beef stew)",
+    "Bolleke de Koninck beer",
+    "Antwerpse handjes biscuits",
+    "Mussels",
+    "Elixir d'Anvers"
+  ],
+  "festivals": [
+    {
+      "name": "Tomorrowland",
+      "where": "Boom",
+      "month": 7,
+      "when": "July",
+      "text": "One of the world's biggest electronic music festivals, held at De Schorre.",
+      "diaspora": true
+    }
+  ],
+  "sport": {
+    "intro": "Royal Antwerp FC, the oldest club in Belgium by registration number, plays at the Bosuil; Beerschot and KV Mechelen are the other major clubs.",
+    "clubs": [
+      {
+        "name": "Royal Antwerp FC",
+        "sport": "Football",
+        "ground": "Bosuil"
+      },
+      {
+        "name": "Beerschot",
+        "sport": "Football",
+        "ground": "Olympisch Stadion"
+      },
+      {
+        "name": "KV Mechelen",
+        "sport": "Football",
+        "ground": "AFAS Stadion"
+      }
+    ]
+  },
+  "community": {
+    "intro": "Antwerp has long sent merchants, diamond dealers and engineers around the world, and Antwerp societies are active from London to New York."
+  },
+  "ancestry": "Tracing your family in Belgium? The State Archives of Belgium (Archéives de l'État / Rijksarchief) hold parish and civil registers, and many can be searched online at search.arch.be."
+}

@@ -1,0 +1,156 @@
+{
+  "slug": "hainaut",
+  "name": "Hainaut",
+  "adjective": "Hainaut",
+  "people": "Belgians from Hainaut",
+  "eyebrow": "Province · Capital: Mons",
+  "title": "Hainaut:",
+  "title_em": "Mons, Charleroi, carnivals and Chimay.",
+  "tagline": "Mons, Tournai's cathedral, Binche carnival, Pairi Daiza and the Trappist beer of Chimay.",
+  "stats": [
+    [
+      "~1.3 M",
+      "inhabitants (approx.)"
+    ],
+    [
+      "French",
+      "main language"
+    ]
+  ],
+  "summary": [
+    "Hainaut is the largest province of Wallonia, with a past of coal and steel and a present of culture and festivals. Mons was European Capital of Culture in 2015, and Tournai has one of the great Romanesque cathedrals.",
+    "Several local traditions are UNESCO-recognised, including the Binche Carnival and the Doudou festival in Mons. The Four Lifts on the Canal du Centre and the Bois du Cazier are World Heritage Sites."
+  ],
+  "map": {
+    "viewBox": "45 190 360 286",
+    "lon0": 0,
+    "x0": -454.25,
+    "pxPerLon": 181.677,
+    "lat0": 0,
+    "y0": 14720.74,
+    "pxPerLat": 285.6242199348565,
+    "towns": [
+      {
+        "name": "Mons",
+        "lat": 50.4542,
+        "lon": 3.9523,
+        "note": "The capital.",
+        "label": "left"
+      },
+      {
+        "name": "Tournai",
+        "lat": 50.6056,
+        "lon": 3.388,
+        "note": "A cathedral city.",
+        "label": "left"
+      },
+      {
+        "name": "Charleroi",
+        "lat": 50.4108,
+        "lon": 4.4446,
+        "note": "The industrial city and airport."
+      },
+      {
+        "name": "Binche",
+        "lat": 50.4093,
+        "lon": 4.1658,
+        "note": "The carnival town.",
+        "label": "left"
+      },
+      {
+        "name": "La Louvière",
+        "lat": 50.4786,
+        "lon": 4.1867,
+        "note": "The boat-lifts."
+      },
+      {
+        "name": "Chimay",
+        "lat": 49.9956,
+        "lon": 4.323,
+        "note": "The Trappist abbey."
+      },
+      {
+        "name": "Brugelette",
+        "lat": 50.5845,
+        "lon": 3.893,
+        "note": "Pairi Daiza.",
+        "label": "left"
+      }
+    ]
+  },
+  "famous_for": [
+    {
+      "title": "Mons",
+      "text": "A Grand-Place, a belfry and the Doudou festival."
+    },
+    {
+      "title": "The Binche carnival",
+      "text": "Gilles in feathered hats and wooden clogs on Shrove Tuesday."
+    },
+    {
+      "title": "Pairi Daiza",
+      "text": "A garden zoo with giant pandas."
+    }
+  ],
+  "places": [
+    {
+      "name": "Tournai Cathedral",
+      "where": "Tournai",
+      "text": "A UNESCO World Heritage Site with five towers."
+    },
+    {
+      "name": "Belfry of Mons",
+      "where": "Mons",
+      "text": "A Baroque belfry."
+    },
+    {
+      "name": "Bois du Cazier",
+      "where": "Marcinelle",
+      "text": "A former coal mine and memorial of the 1956 disaster."
+    }
+  ],
+  "food": [
+    "Frites with fricadelle",
+    "Chimay beer and cheese",
+    "Saint-Feuillien",
+    "Escavèche (marinated fish)",
+    "Maquée cheese"
+  ],
+  "festivals": [
+    {
+      "name": "Binche Carnival",
+      "where": "Binche",
+      "month": 2,
+      "when": "February or March (Shrove Tuesday)",
+      "text": "The Gilles parade through town, recognised by UNESCO.",
+      "diaspora": true
+    },
+    {
+      "name": "Doudou",
+      "where": "Mons",
+      "month": 6,
+      "when": "Trinity Sunday (May or June)",
+      "text": "A procession of St George fighting the dragon, with locals dancing.",
+      "diaspora": true
+    }
+  ],
+  "sport": {
+    "intro": "Royal Charleroi and RAAL La Louvière are the local football clubs, and cycling races pass through the province every spring.",
+    "clubs": [
+      {
+        "name": "Royal Charleroi SC",
+        "sport": "Football",
+        "ground": "Stade du Pays de Charleroi"
+      },
+      {
+        "name": "RAAL La Louvière",
+        "sport": "Football",
+        "ground": "Stade du Tivoli"
+      }
+    ]
+  },
+  "community": {
+    "intro": "Hainaut's mining and steel towns drew Italian, Polish and other workers, so many families here have roots in several countries."
+  },
+  "ancestry": "Tracing your family in Belgium? The State Archives of Belgium (Archéives de l'État / Rijksarchief) hold parish and civil registers, and many can be searched online at search.arch.be."
+}
